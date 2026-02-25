@@ -7,7 +7,7 @@ public enum Natureza {
     ENTRADA("+"),
     SAIDA("-");
     
-    private String sinal;
+    private final String sinal;
     
     Natureza(String sinal) {
         this.sinal = sinal;
