@@ -23,7 +23,7 @@ public class LerArquivo implements IUseCase<LerArquivoInputDto, LerArquivoOutput
 
     @Override
     public LerArquivoOutputDto executar(LerArquivoInputDto inputDto) {
-        try (BufferedReader reader = new BufferedReader(new InputStreamReader(inputDto.arquivoCnab()))) {
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(inputDto.arquivoCnab().getInputStream()))) {
             String linha;
             while((linha = reader.readLine()) != null) {
                 LinhaCnabDto cnab = LinhaMapper.parse(linha);
