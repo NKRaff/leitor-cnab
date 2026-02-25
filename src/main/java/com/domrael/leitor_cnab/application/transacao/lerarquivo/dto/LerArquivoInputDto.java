@@ -1,8 +1,8 @@
 package com.domrael.leitor_cnab.application.transacao.lerarquivo.dto;
 
-import java.nio.file.Files;
+import java.io.InputStream;
 
 public record LerArquivoInputDto(
-        Files arquivoCnab
+        InputStream arquivoCnab
 ) {
 }
