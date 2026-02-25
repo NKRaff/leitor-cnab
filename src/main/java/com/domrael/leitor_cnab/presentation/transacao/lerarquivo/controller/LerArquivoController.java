@@ -1,7 +1,6 @@
 package com.domrael.leitor_cnab.presentation.transacao.lerarquivo.controller;
 
 import com.domrael.leitor_cnab.application.IUseCase;
-import com.domrael.leitor_cnab.application.IUseCaseSemRetorno;
 import com.domrael.leitor_cnab.application.transacao.lerarquivo.dto.LerArquivoInputDto;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
