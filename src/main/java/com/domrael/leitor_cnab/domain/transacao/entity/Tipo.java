@@ -24,4 +24,12 @@ public enum Tipo {
         this.natureza = natureza;
     }
 
+    public static Tipo paraEnum(int codigo) {
+        for(Tipo tipo : Tipo.values()) {
+            if(tipo.getCodigo() == codigo)
+                return tipo;
+        }
+        throw new IllegalArgumentException("Código invalido para Tipo");
+    }
+
 }
