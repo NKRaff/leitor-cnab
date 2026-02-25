@@ -16,7 +16,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 
 @Service
-public class LerArquivo implements IUseCase<LerArquivoInputDto, LerArquivoOutputDto> {
+public class LerArquivoUseCase implements IUseCase<LerArquivoInputDto, LerArquivoOutputDto> {
 
     @Autowired
     private ITransacaoRepository transacaoRepo;
