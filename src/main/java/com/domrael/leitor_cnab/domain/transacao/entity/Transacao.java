@@ -53,7 +53,7 @@ public class Transacao {
     private LocalDateTime createdAt;
 
     public Transacao(
-            Tipo tipo,
+            int codigo,
             BigDecimal valor,
             String cpf,
             String cartao,
@@ -62,7 +62,7 @@ public class Transacao {
             String dono,
             String loja
     ) {
-        this.tipo = tipo;
+        this.tipo = Tipo.paraEnum(codigo);
         this.valor = valor;
         this.cpf = cpf;
         this.cartao = cartao;
