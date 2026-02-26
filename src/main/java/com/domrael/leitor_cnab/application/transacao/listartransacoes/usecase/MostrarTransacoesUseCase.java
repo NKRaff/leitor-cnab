@@ -6,9 +6,11 @@ import com.domrael.leitor_cnab.application.transacao.listartransacoes.mapper.Mos
 import com.domrael.leitor_cnab.domain.transacao.entity.Transacao;
 import com.domrael.leitor_cnab.domain.transacao.repository.ITransacaoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class MostrarTransacoesUseCase implements IUseCase<Void, MostrarTransacoesOutputDto> {
 
     @Autowired
